@@ -1,0 +1,9 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: turkey-run-game-01 — "Make the best turkey escape game" (make.fun).
+Entry: "Turkey Run — The Great Thanksgiving Escape", a complete original
+side-scrolling turkey escape game: title screen, a run with HUD (score,
+distance, lives), farmyard → barn → kitchen stages, the farmer chasing
+from behind, fences, pumpkins, swinging carving knives and a hot oven to
+dodge, corn and a golden feather to collect, and caught/escaped end
+screens with restart. Keyboard + mouse, static files, no network.
